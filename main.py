@@ -31,7 +31,7 @@ def filtered(items, type, category):
             filtered_data.append(data)
 
     if not category:
-        return filtered_data[:5]
+        return filtered_data[:7]
 
     return filtered_data
 
